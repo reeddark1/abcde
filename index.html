@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مغامرة السماء</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>مغامرة السماء</h1>
+    <div class="hud">
+      <span>النقاط: <strong id="score">0</strong></span>
+      <button id="restart" type="button">إعادة اللعب</button>
+    </div>
+    <canvas id="game" width="960" height="540" aria-label="لعبة منصات"></canvas>
+    <p class="controls">تحرك: ← → أو A D — القفز: Space أو ↑ أو W</p>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
